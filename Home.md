@@ -1,0 +1,18 @@
+# Logger for NB and Berthold
+
+## Changes from balon/logger
+
+### IP
+
+There is an implementation of an actual IP to the monitor.py. the IP is shown on the display. It either gets IP from the DHCP or it will set its own for direct connection (it has to be verified in another network).
+
+### Berthold
+
+When Berthold is connected, it shows the last measured value on the display. 
+
+For correct recognition of Berthold and NB, rules were set in /etc/udev/rules.d/descriptive-name.rules:
+
+'SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A7006Wh6", SYMLINK+="nb"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A60181R1", SYMLINK+="koule"'
+
+Value of 'ATTRS{serial}' was taken from /dev/serial/by-id Now they are reached through '/dev/nb' and 'dev/koule'.
