@@ -15,4 +15,4 @@ For correct recognition of Berthold and NB, rules were set in _/etc/udev/rules.d
     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A7006Wh6", SYMLINK+="nb"
     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A60181R1", SYMLINK+="koule"
 
-Value of _ATTRS{serial}_ was taken from /dev/serial/by-id Now they are reached through _/dev/nb_ and _dev/koule_.
+Value of _ATTRS{serial}_ was taken from _/dev/serial/by-id_ Now they are reached through _/dev/nb_ and _dev/koule_.
