@@ -10,9 +10,9 @@ There is an implementation of an actual IP to the monitor.py. the IP is shown on
 
 When Berthold is connected, it shows the last measured value on the display. 
 
-For correct recognition of Berthold and NB, rules were set in /etc/udev/rules.d/descriptive-name.rules:
+For correct recognition of Berthold and NB, rules were set in _/etc/udev/rules.d/descriptive-name.rules_:
 
     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A7006Wh6", SYMLINK+="nb"
     SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="A60181R1", SYMLINK+="koule"
 
-Value of 'ATTRS{serial}' was taken from /dev/serial/by-id Now they are reached through _/dev/nb_ and 'dev/koule'.
+Value of _ATTRS{serial}_ was taken from /dev/serial/by-id Now they are reached through _/dev/nb_ and _dev/koule_.
