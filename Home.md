@@ -4,7 +4,7 @@
 
 ### IP
 
-There is an implementation of an actual IP to the monitor.py. The IP is shown on the display. It either gets IP from the DHCP or it will set its own for direct connection (it has to be verified in another network).
+There is an implementation of an actual IP to the monitor.py. The IP is shown on the display. It either gets IP from the DHCP or it will set its own for direct connection.
 
 ### Berthold
 
